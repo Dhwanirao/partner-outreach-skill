@@ -5,7 +5,7 @@ contacts at a partner organization: map who matters, send a first email that
 names relevant customer accounts and ties your work to their KPI, follow up
 with value.
 
-**Who it's for:** partner managers and partnerships leaders at system integrators, services firms or consulting companies who work with cloud, data platform and Frontier AI partners.
+**Who it's for:** partner managers and partnerships leaders at system integrators, services firms or consulting companies who work with cloud, data platform, and Frontier AI partners.
 
 ## Install
 **Option A: git clone (simplest)**
